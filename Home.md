@@ -18,15 +18,14 @@ E.g., list of repos with help text -> individual repo overview -> detailed views
 
 Dashboard will, eventually, contain:
 
-* number of open Issues + indicator of whether this value went up or down,
-* number of open Pull Requests + indicator of whether this number went up or down,
-* number of Issues closed + indicator of whether this number went up or down,
+* number of open Issues + indicator of whether this value went up or down and by how much it's gone up/down,
+* number of open Pull Requests + indicator of whether this number went up or down and by how much it's gone up/down,
 * number of Pull Requests merged + indicator of whether this number went up or down,
-* number of issues associated with each label, as well as the number associated with no label,
-* average Issue age,
-* average Pull Request age,
-* date oldest Issue was opened,
-* date oldest Pull Request was opened,
+* number of issues associated with each label, as well as the number associated with no label + trend over time,
+* average Issue age + ability to view trend over time,
+* average Pull Request age + ability to view trend over time,
+* date oldest Issue was opened + ability to view trend over time,
+* date oldest Pull Request was opened + ability to view trend over time,
 * code quality + indicator of if this has gotten better or worse,
 * code churn + indicators of if that's gotten better or worse,
 * test suite execution time + indicator of if that's gone up or down.
