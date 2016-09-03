@@ -1,20 +1,38 @@
 # Brainstorming
 
-* Backend: Sinatra
-  * Provide everything via JSON APIs, pull everything together in the frontend
-    * pros: maybe easier bc that's what all the frontend frameworks assume
-    * cons: bad for SEO, difficulty making URLs work properly. latter maybe alleviated by Sinatra's ease of routing?
-* Frontend
+* Backend tool options
+  * Sinatra
+    * Pros: Small.
+    * Cons: No integrated templating or models.
+  * Rails
+    * Pros: Easy to find developers for, MVC all in one package.
+    * Cons: Complexity.
+* Frontend tool options
   * [Highcharts](http://www.highcharts.com/)? REALLY FREAKING EXPENSIVE. FIND SOMETHING ELSE.
   * [jQuery](https://jquery.com/)
   * [Handlebars](http://handlebarsjs.com/)
   * [React](https://facebook.github.io/react/), possibly?
 
-Dashboards are glanceable information &mdash; for alerting you that something's wrong, or verifying that something isn't. Use a "overview, select, then dive deep" approach. In other words, provide glanceable information at the top level, and allow a way to delve deeper.
+General design things to consider:
+1. Provide everything via JSON APIs, pull everything together in the frontend?
+  * Pros: maybe easier bc that's what all the frontend frameworks seem to assume
+  * Cons: bad for SEO, difficulty making URLs work properly. (e.g., if you use HTML Push State to add /blah, you need directly going to /blah to wind up in the same state)
+2. Should it be possible to make it a proper service?
+  * Pros:
+    * allow other projects to use it,
+    * possible source of income for Ruby Together?
+  * Cons:
+    * considerable added complexity &mdash; maybe? may not be true if we want the ability to add/edit projects without re-deploying.
 
-E.g., list of repos with help text -> individual repo overview -> detailed views of parts of the overview.
+## Glanceable Information
 
-## Dashboard contents
+Dashboards are for glanceable information. They alert you that something is wrong and allow you to, at a glance, check whether something is or is not wrong.
+
+A good approach for this kind of interface is "overview, select, dive deep." In other words, provide glanceable information at the top level, and allow a way to request more information.
+
+As an example, we could have the top level of the site contain a small amount of high-level information about each repository, so you can quickly find areas of interest. Then, you can have a repository-level overview &mdash; basically a superset of what how_is provides. Once in that view, you could have an option to view details for part of an overview, such as trends of a section over time.
+
+## Dashboard Contents
 
 Dashboard will, eventually, contain:
 
