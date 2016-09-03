@@ -52,3 +52,5 @@ Dashboard will, eventually, contain:
 * callout of label with most opened issues in the last month
 
 Anything that has an indicator of whether it's changed for better or worse would be able to be expanded to view more details &mdash; e.g. a graph or an external link (such as to Code Climate).
+
+Some of this information is [from Code Climate](https://codeclimate.com/github/rubygems/rubygems).
