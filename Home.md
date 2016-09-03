@@ -18,7 +18,7 @@ General design things to consider:
 1. Provide everything via JSON APIs, pull everything together in the frontend?
   * Pros: maybe easier bc that's what all the frontend frameworks seem to assume
   * Cons: bad for SEO, difficulty making URLs work properly. (e.g., if you use HTML Push State to add /blah, you need directly going to /blah to wind up in the same state)
-2. Should it be possible to make it a proper service?
+2. Make it a proper service with a way to manage repositories? (as opposed to just specifying repositories in some configuration somewhere, and redeploying to add/remove them)
   * Pros:
     * allow other projects to use it,
     * possible source of income for Ruby Together?
