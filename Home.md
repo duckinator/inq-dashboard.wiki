@@ -5,7 +5,7 @@
     * pros: maybe easier bc that's what all the frontend frameworks assume
     * cons: bad for SEO, difficulty making URLs work properly. latter maybe alleviated by Sinatra's ease of routing?
 * Frontend
-  * [Highcharts](http://www.highcharts.com/)
+  * [Highcharts](http://www.highcharts.com/)?
   * [jQuery](https://jquery.com/)
   * [Handlebars](http://handlebarsjs.com/)
   * [React](https://facebook.github.io/react/), possibly?
