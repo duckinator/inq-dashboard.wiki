@@ -14,6 +14,7 @@
   * [React](https://facebook.github.io/react/), possibly?
 
 General design things to consider:
+
 1. Provide everything via JSON APIs, pull everything together in the frontend?
   * Pros: maybe easier bc that's what all the frontend frameworks seem to assume
   * Cons: bad for SEO, difficulty making URLs work properly. (e.g., if you use HTML Push State to add /blah, you need directly going to /blah to wind up in the same state)
