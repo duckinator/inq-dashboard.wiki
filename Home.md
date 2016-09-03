@@ -8,7 +8,7 @@
   * [Highcharts](http://www.highcharts.com/)
   * [jQuery](https://jquery.com/)
   * [Handlebars](http://handlebarsjs.com/)
-  * [React](https://facebook.github.io/react/), if necessary?
+  * [React](https://facebook.github.io/react/), possibly?
 
 Dashboards are glanceable information &mdash; for alerting you that something's wrong, or verifying that something isn't. Use a "overview, select, then dive deep" approach. In other words, provide glanceable information at the top level, and allow a way to delve deeper.
 
