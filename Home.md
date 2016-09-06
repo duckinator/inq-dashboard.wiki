@@ -8,7 +8,7 @@
     * Pros: Easy to find developers for, MVC all in one package.
     * Cons: Complexity.
 * Frontend tool options
-  * [Highcharts](http://www.highcharts.com/)? REALLY FREAKING EXPENSIVE. FIND SOMETHING ELSE.
+  * [Highcharts](http://www.highcharts.com/) &mdash; free for non-profit projects
   * [jQuery](https://jquery.com/)
   * [Handlebars](http://handlebarsjs.com/)
   * [React](https://facebook.github.io/react/), possibly?
