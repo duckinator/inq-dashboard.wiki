@@ -54,3 +54,15 @@ Dashboard will, eventually, contain:
 Anything that has an indicator of whether it's changed for better or worse would be able to be expanded to view more details &mdash; e.g. a graph or an external link (such as to Code Climate).
 
 Some of this information would be pulled [from Code Climate](https://codeclimate.com/github/rubygems/rubygems).
+
+## Data Lifetimes
+
+Below, "permanently" means "until we decide to purge it because we're running out of space."
+
+Reports are kept for:
+
+* each month's (permanent)
+* previous + current week
+* previous + current day
+
+This allows diffs for the last day, week, month, quarter, and year as well as between arbitrary months.
