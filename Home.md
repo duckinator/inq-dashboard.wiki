@@ -33,6 +33,8 @@ A good approach for this kind of interface is "overview, select, dive deep." In 
 
 As an example, we could have the top level of the site contain a small amount of high-level information about each repository, so you can quickly find areas of interest. Then, you can have a repository-level overview &mdash; basically a superset of what how_is provides. Once in that view, you could have an option to view details for part of an overview, such as trends of a section over time.
 
+Related: http://www.infovis-wiki.net/index.php/Focus-plus-Context
+
 ## Dashboard Contents
 
 Dashboard will, eventually, contain:
