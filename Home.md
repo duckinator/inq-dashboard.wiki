@@ -59,12 +59,11 @@ Some of this information would be pulled [from Code Climate](https://codeclimate
 
 ## Data Lifetimes
 
-Below, "permanently" means "until we decide to purge it because we're running out of space."
+**NOTE:** These are just preliminary numbers that are hopefully generous enough to accommodate anything we want to do. The final numbers may be different.
 
-Reports are kept for:
-
-* each month's (permanent)
-* previous + current week
-* previous + current day
-
-This allows diffs for the last day, week, month, quarter, and year as well as between arbitrary months.
+| Report precision | Timeframe this precision should be supported |
+|------------------|----------------------------------------------|
+| Yearly           | forever                                      |
+| Monthly          | last 3 years                                 |
+| Weekly           | last 6 months                                |
+| Daily            | last 3 months                                |
